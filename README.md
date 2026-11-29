@@ -1,0 +1,17 @@
+# The December Files
+
+**24 days. 24 cases. One hidden mystery.**
+
+The December Files is a YouTube technical advent calendar. From December 1–24, 2026, investigate short mysteries from the fictional Northstar Systems. The cases cover software, AI and operations.
+
+Find released cases and their exhibits on the [Evidence Board](EVIDENCE_BOARD.md). For each case, leave your findings in the episode's comments:
+
+```text
+Root cause:
+Supporting evidence:
+Recommended fix:
+```
+
+Daily solutions generally appear the following day. The final solution and investigation report are scheduled for later on December 24.
+
+Follow the evidence.
