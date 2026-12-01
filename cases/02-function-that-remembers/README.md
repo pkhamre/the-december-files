@@ -40,6 +40,6 @@ print(create_report('auth'))
 
 ## Resources
 
-[Runnable Python example](demo/case02.py)
+[Official solution](solution.md) · [Runnable Python example](demo/case02.py)
 
 [Back to the Evidence Board](../../README.md#evidence-board)
