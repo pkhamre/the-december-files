@@ -28,4 +28,8 @@ python3  ...  /mnt/case003/remediation.log (deleted)
 
 The process command line identifies `remediation-worker.py`.
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)
