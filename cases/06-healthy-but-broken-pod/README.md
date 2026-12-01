@@ -45,4 +45,8 @@ Database unavailable
 }
 ```
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)
