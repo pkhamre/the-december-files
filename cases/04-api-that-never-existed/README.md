@@ -44,4 +44,8 @@ AttributeError: 'PosixPath' object has no attribute 'read_content'
 ['read_bytes', 'read_text']
 ```
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)

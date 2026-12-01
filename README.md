@@ -21,4 +21,5 @@ Follow the evidence.
 - **[Case #01 — The Unreachable Container](cases/01-unreachable-container/README.md)** · [Evidence](cases/01-unreachable-container/README.md#evidence) · [Solution](cases/01-unreachable-container/solution.md) · [Demo files](cases/01-unreachable-container/demo/)
 - **[Case #02 — The Function That Remembers](cases/02-function-that-remembers/README.md)** · [Evidence](cases/02-function-that-remembers/README.md#evidence) · [Solution](cases/02-function-that-remembers/solution.md) · [Runnable Python example](cases/02-function-that-remembers/demo/case02.py)
 - **[Case #03 — The Missing Disk Space](cases/03-missing-disk-space/README.md)** · [Evidence](cases/03-missing-disk-space/README.md#evidence) · [Solution](cases/03-missing-disk-space/solution.md)
-- **[Case #04 — The API That Never Existed](cases/04-api-that-never-existed/README.md)** · [Evidence](cases/04-api-that-never-existed/README.md#evidence)
+- **[Case #04 — The API That Never Existed](cases/04-api-that-never-existed/README.md)** · [Evidence](cases/04-api-that-never-existed/README.md#evidence) · [Solution](cases/04-api-that-never-existed/solution.md)
+- **[Case #05 — The Vanishing Commit](cases/05-vanishing-commit/README.md)** · [Evidence](cases/05-vanishing-commit/README.md#evidence)
