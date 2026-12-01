@@ -22,4 +22,5 @@ Follow the evidence.
 - **[Case #02 — The Function That Remembers](cases/02-function-that-remembers/README.md)** · [Evidence](cases/02-function-that-remembers/README.md#evidence) · [Solution](cases/02-function-that-remembers/solution.md) · [Runnable Python example](cases/02-function-that-remembers/demo/case02.py)
 - **[Case #03 — The Missing Disk Space](cases/03-missing-disk-space/README.md)** · [Evidence](cases/03-missing-disk-space/README.md#evidence) · [Solution](cases/03-missing-disk-space/solution.md)
 - **[Case #04 — The API That Never Existed](cases/04-api-that-never-existed/README.md)** · [Evidence](cases/04-api-that-never-existed/README.md#evidence) · [Solution](cases/04-api-that-never-existed/solution.md)
-- **[Case #05 — The Vanishing Commit](cases/05-vanishing-commit/README.md)** · [Evidence](cases/05-vanishing-commit/README.md#evidence)
+- **[Case #05 — The Vanishing Commit](cases/05-vanishing-commit/README.md)** · [Evidence](cases/05-vanishing-commit/README.md#evidence) · [Solution](cases/05-vanishing-commit/solution.md)
+- **[Case #06 — The Healthy but Broken Pod](cases/06-healthy-but-broken-pod/README.md)** · [Evidence](cases/06-healthy-but-broken-pod/README.md#evidence)

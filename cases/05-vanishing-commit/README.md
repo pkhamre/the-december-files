@@ -38,4 +38,8 @@ a3f21a0 HEAD@{2}: commit: Register approved operational change
 
 The short hashes here are illustrative.
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)
