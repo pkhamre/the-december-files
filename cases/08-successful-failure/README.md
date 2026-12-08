@@ -25,4 +25,8 @@ pipeline status: 0
 evaluation: PASS
 ```
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)
