@@ -34,4 +34,8 @@ actor: ops-agent-07
 category: cost-optimization
 ```
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)
