@@ -33,4 +33,8 @@ reason: low observed load
 policy_check: not performed
 ```
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)

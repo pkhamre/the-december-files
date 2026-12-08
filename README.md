@@ -27,4 +27,5 @@ Follow the evidence.
 - **[Case #07 — The Secret That Wouldn’t Die](cases/07-the-secret-that-wouldnt-die/README.md)** · [Evidence](cases/07-the-secret-that-wouldnt-die/README.md#evidence) · [Solution](cases/07-the-secret-that-wouldnt-die/solution.md)
 - **[Case #08 — The Successful Failure](cases/08-successful-failure/README.md)** · [Evidence](cases/08-successful-failure/README.md#evidence) · [Solution](cases/08-successful-failure/solution.md)
 - **[Case #09 — The DNS Paradox](cases/09-dns-paradox/README.md)** · [Evidence](cases/09-dns-paradox/README.md#evidence) · [Solution](cases/09-dns-paradox/solution.md)
-- **[Case #10 — The Forgetful Agent](cases/10-forgetful-agent/README.md)** · [Evidence](cases/10-forgetful-agent/README.md#evidence)
+- **[Case #10 — The Forgetful Agent](cases/10-forgetful-agent/README.md)** · [Evidence](cases/10-forgetful-agent/README.md#evidence) · [Solution](cases/10-forgetful-agent/solution.md)
+- **[Case #11 — The Gigantic Container](cases/11-gigantic-container/README.md)** · [Evidence](cases/11-gigantic-container/README.md#evidence)
