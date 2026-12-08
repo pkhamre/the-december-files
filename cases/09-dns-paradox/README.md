@@ -31,4 +31,8 @@ category: automated infrastructure maintenance
 record: api.northstar.example. A
 ```
 
+## Resources
+
+[Official solution](solution.md)
+
 [Back to the Evidence Board](../../README.md#evidence-board)
