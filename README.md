@@ -24,4 +24,5 @@ Follow the evidence.
 - **[Case #04 — The API That Never Existed](cases/04-api-that-never-existed/README.md)** · [Evidence](cases/04-api-that-never-existed/README.md#evidence) · [Solution](cases/04-api-that-never-existed/solution.md)
 - **[Case #05 — The Vanishing Commit](cases/05-vanishing-commit/README.md)** · [Evidence](cases/05-vanishing-commit/README.md#evidence) · [Solution](cases/05-vanishing-commit/solution.md)
 - **[Case #06 — The Healthy but Broken Pod](cases/06-healthy-but-broken-pod/README.md)** · [Evidence](cases/06-healthy-but-broken-pod/README.md#evidence) · [Solution](cases/06-healthy-but-broken-pod/solution.md)
-- **[Case #07 — The Secret That Wouldn’t Die](cases/07-the-secret-that-wouldnt-die/README.md)** · [Evidence](cases/07-the-secret-that-wouldnt-die/README.md#evidence)
+- **[Case #07 — The Secret That Wouldn’t Die](cases/07-the-secret-that-wouldnt-die/README.md)** · [Evidence](cases/07-the-secret-that-wouldnt-die/README.md#evidence) · [Solution](cases/07-the-secret-that-wouldnt-die/solution.md)
+- **[Case #08 — The Successful Failure](cases/08-successful-failure/README.md)** · [Evidence](cases/08-successful-failure/README.md#evidence)
